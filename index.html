@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elijila</title>
+    <meta name="description" content="Art portfolio of elijila.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f2eb;
+            color: #24231f;
+            font-family: Georgia, serif;
+        }
+
+        header {
+            padding: 35px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            letter-spacing: -2px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #24231f;
+            text-decoration: none;
+            margin-left: 25px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        .intro {
+            padding: 110px 8% 90px;
+        }
+
+        .intro h1 {
+            font-size: clamp(65px, 12vw, 130px);
+            letter-spacing: -7px;
+            font-weight: normal;
+            line-height: 1;
+        }
+
+        .intro p {
+            margin-top: 25px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #77736b;
+        }
+
+        .gallery {
+            padding: 30px 8% 100px;
+        }
+
+        .gallery h2 {
+            font-size: 22px;
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .art-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .art {
+            aspect-ratio: 1 / 1;
+            background: #e5dfd3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #aaa295;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            overflow: hidden;
+        }
+
+        .art img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        footer {
+            padding: 30px 8%;
+            border-top: 1px solid #ded9ce;
+            display: flex;
+            justify-content: space-between;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #77736b;
+        }
+
+        @media (max-width: 650px) {
+            .art-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .intro {
+                padding-top: 80px;
+            }
+
+            .intro h1 {
+                letter-spacing: -4px;
+            }
+
+            nav a {
+                margin-left: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">elijila_</div>
+        <nav>
+            <a href="#art">Art</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="intro">
+        <h1>elijila_</h1>
+        <p>Illustration, characters & other things.</p>
+    </section>
+
+    <section class="gallery" id="art">
+        <h2>Selected works</h2>
+        <div class="art-grid">
+            <div class="art">Artwork 01</div>
+            <div class="art">Artwork 02</div>
+            <div class="art">Artwork 03</div>
+            <div class="art">Artwork 04</div>
+            <div class="art">Artwork 05</div>
+            <div class="art">Artwork 06</div>
+        </div>
+    </section>
+
+    <section class="gallery" id="about">
+        <h2>About</h2>
+        <p style="font-family: Arial, sans-serif; font-size: 14px; color: #77736b;">
+            An artist exploring illustration, characters and visual storytelling.
+        </p>
+    </section>
+
+    <footer>
+        <span>© 2026 elijila_</span>
+        <span>Made with care.</span>
+    </footer>
+
+</body>
+</html>
